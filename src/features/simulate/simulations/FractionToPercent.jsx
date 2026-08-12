@@ -80,6 +80,10 @@ export default function FractionToPercent({ onComplete }) {
         {bothRevealed ? 'Add the percents — what is the total?' : 'Tap each card to convert it to a percent!'}
       </p>
 
+      <div style={{ fontSize: '0.9rem', fontWeight: 800, textAlign: 'center', color: 'rgba(255,255,255,0.75)', marginBottom: 6 }}>
+        💡 Tap each card to flip it from a fraction into a percent!
+      </div>
+
       <div className="basket-row">
         {[setup.f1, setup.f2].map((f, i) => (
           <div key={i} className={`basket-item${i < revealed ? ' filled' : ''}`} onClick={() => tapCard(i)}>

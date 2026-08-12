@@ -72,6 +72,20 @@ export default function PercentSentence({ onComplete }) {
         <span className="ns-op">%</span>
       </div>
 
+      {/* ── Live feedback label ── */}
+      {!confirmed && value !== '' && (
+        <div style={{
+          fontSize: '0.95rem',
+          fontWeight: 800,
+          textAlign: 'center',
+          transition: 'color 0.2s',
+          color: Number(value) === setup.answer ? 'var(--gold)' : 'rgba(255,82,82,0.85)',
+          margin: '4px 0',
+        }}>
+          {Number(value) === setup.answer ? '✨ Looks right!' : '🤔 Not quite…'}
+        </div>
+      )}
+
       {/* ── Number pad (hidden after confirm) ── */}
       {!confirmed && <NumberPad value={value} onChange={setValue} onSubmit={handleSubmit} />}
 

@@ -79,6 +79,10 @@ export default function FractionBondSim({ onComplete }) {
 
       <p className="sim-instruction">Find the missing number in the fraction↔percent bond!</p>
 
+      <div style={{ fontSize: '0.9rem', fontWeight: 800, textAlign: 'center', color: 'rgba(255,255,255,0.75)', marginBottom: 6 }}>
+        🔗 Find the missing piece — use Numerator ÷ Denominator × 100!
+      </div>
+
       {/* ── Diagram ── */}
       <FractionPercentBond
         numerator={setup.numerator}
